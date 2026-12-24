@@ -1,50 +1,52 @@
 # Chris Burt — Quantum Heron Labs
 
-I build AI systems that show their work — governed agent harnesses, a study
-system for my two kids, and workflow tools for small businesses.
-Woodruff, South Carolina.
+I build AI systems that show their work. Quantum Heron Labs LLC is a
+founder-led engineering practice in Upstate South Carolina, focused on
+governed agent harnesses, reliable execution and business workflow automation.
 
-Quantum Heron Labs LLC is my one-person practice. The work runs in three
-directions, all on the same proof base:
+The work has four connected areas:
 
-- **Contracting** — agent harnesses and tool integration for startups,
-  agencies, and tech teams: systems that keep AI agents honest in
-  production, with receipts for everything they do.
-- **Community** — free, hands-on AI help for independently owned businesses
-  across the Upstate: one boring job that eats the week, built with the
-  owner and handed back working.
-- **Education** — learning tools built for my own kids and rebuilt every
-  day against how they actually use them.
+- **[Build](https://quantumheronlabs.com/build/)** — AI reliability audits,
+  workflow transformation pilots and infrastructure stewardship. Scope and
+  acceptance criteria are agreed before work begins.
+- **[Systems](https://quantumheronlabs.com/systems/)** — self-hosted agent
+  infrastructure, durable tasks, explicit approvals, and spending controls.
+- **[Community](https://quantumheronlabs.com/community/)** — QHL is preparing
+  free, practical AI workshops for independent Upstate businesses. The first
+  date and venue are pending.
+- **[Learn](https://quantumheronlabs.com/learn/)** — applied learning research
+  on practice allocation, narrated reading and independent comprehension.
 
-## Start here
+## Inspect the work
 
 1. **[Task Fabric](https://github.com/QuantumHeronLabs/task-fabric-svn)** —
-   the proof anchor. A local-first control plane for coding agents:
-   durable tasks on an append-only ledger, honest failure semantics
-   ("a worker exit never implies success — only the ledger does"), and
-   fail-closed spend control. 416 tests, MIT, mine end to end.
-2. **[quantumheronlabs.com](https://quantumheronlabs.com)** — the site
-   itself, and the repo behind it:
-   [quantumheronlabs-buildweek](https://github.com/QuantumHeronLabs/quantumheronlabs-buildweek).
-   Three doors — Contracting, Community, Education — no public pricing,
-   every claim on it checkable.
-3. **[Palmetteaux estimator case study](https://quantumheronlabs.com/contracting/palmetteaux-estimator/)** —
-   worked proof, live today: a customer sends a photo, a governed AI
-   drafts the estimate under the owner's own pricing and safety rules,
-   and a human confirms before anything is booked. From my own Upstate
-   handyman business, run live against the production system.
+   a public local-first control plane for agent task execution. The
+   [evidence record](https://quantumheronlabs.com/work/#task-fabric)
+   documents 416 reported tests at commit `abb3355`, along with its
+   verification scope and current Level 3 classification.
+2. **[Palmetteaux estimator](https://quantumheronlabs.com/contracting/palmetteaux-estimator/)** —
+   two live demonstrations of an owner-reviewed photo-to-estimate workflow
+   from my own trades business. It is a deployment walkthrough, not evidence
+   of independent paid adoption.
+3. **[Sample reliability audit](https://quantumheronlabs.com/build/sample-audit/)** —
+   a sanitized internal infrastructure audit showing actual findings and
+   their remediation status.
+4. **[Accountability demonstration](https://quantumheronlabs.com/build/accountability-demo/)** —
+   an inspectable synthetic reference trace separating approval, execution,
+   and spend reconciliation.
 
-## Why there are only a few public repos
+The [Work page](https://quantumheronlabs.com/work/) distinguishes verified
+technical capability, operational use and independent commercial validation.
 
-Most of my work is private — client systems and my household's own
-systems don't belong on a public profile. What is public here is the
-scrubbed, checkable slice I can show: the public repos are snapshots
-chosen because a stranger can verify them, not a complete inventory of
-what I've built. Where a public repo builds on someone else's work, its
-README says so at the top, in plain language.
+## Public repositories
+
+The public repositories are a deliberately selected, inspectable subset of
+QHL's work. Private infrastructure and personal or client data remain
+private. Where a public repository builds on someone else's work, its
+documentation identifies the upstream source.
 
 ## Contact
 
-Through the site: <https://quantumheronlabs.com/> — the Contact pill
-opens an email with the door in the subject line
-(`[Contracting]`, `[Community]`, or `[Education]`).
+[quantumheronlabs.com/contact](https://quantumheronlabs.com/contact/) —
+choose a subject: `[Build]`, `[Community]`, `[Learn]` or `[Research]`.
+QHL accepts scoped engineering inquiries, including 1099/C2C contract work.
